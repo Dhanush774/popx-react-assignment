@@ -1,0 +1,68 @@
+.profile-page{
+    height:100%;
+    background:#F7F8F9;
+}
+
+.header{
+    background:#fff;
+    padding:22px 20px;
+    box-shadow:0 1px 3px rgba(0,0,0,0.05);
+}
+
+.header h3{
+    font-size:18px;
+    font-weight:500;
+    color:#1D2226;
+}
+
+.profile-info{
+    display:flex;
+    align-items:center;
+    padding:25px 20px;
+    gap:18px;
+}
+
+.profile-image{
+    position:relative;
+}
+
+.profile-image img{
+    width:76px;
+    height:76px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.camera-icon{
+    position:absolute;
+    bottom:0;
+    right:0;
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    background:#6C25FF;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:12px;
+}
+
+.user-details h4{
+    font-size:16px;
+    margin-bottom:5px;
+}
+
+.user-details p{
+    color:#555;
+    font-size:14px;
+}
+
+.description{
+    padding:0 20px;
+    font-size:14px;
+    line-height:1.6;
+    color:#444;
+    border-bottom:1px dashed #d8d8d8;
+    padding-bottom:25px;
+}

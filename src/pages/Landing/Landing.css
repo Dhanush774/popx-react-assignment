@@ -1,0 +1,45 @@
+.landing-container {
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.landing-content {
+  width: 100%;
+  padding: 32px 20px;
+}
+
+.landing-content h1 {
+  font-size: 28px;
+  color: #1d2226;
+  font-weight: 600;
+}
+
+.landing-content p {
+  margin-top: 10px;
+  color: #6b7280;
+  line-height: 1.5;
+  font-size: 18px;
+}
+
+.create-btn {
+  margin-top: 30px;
+  display: block;
+  text-align: center;
+  padding: 14px;
+  background: #6c25ff;
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.login-btn {
+  margin-top: 12px;
+  display: block;
+  text-align: center;
+  padding: 14px;
+  background: #cebafb;
+  color: #1d2226;
+  border-radius: 6px;
+  font-weight: 500;
+}
